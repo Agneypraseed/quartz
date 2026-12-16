@@ -19,7 +19,7 @@ Technical documentation and learnings.
 ### Maths
 
 - **Linear algebra** — [[notes/Maths/Linear Algebra/Vector Spaces|Vector Spaces]] · [[notes/Maths/Linear Algebra/Span|Span]]
-- **Maths in AI** — [[notes/Maths/Maths in AI/Foundations|Foundations]] · [[notes/Maths/Maths in AI/Linear Algebra|Linear Algebra]] · [[notes/Maths/Maths in AI/Vectors|Vectors]] · [[notes/Maths/Maths in AI/Vectors in Numpy|Vectors in NumPy]] · [[notes/Maths/Maths in AI/EigenValues|Eigenvalues]]
+- **Maths in AI** — [[notes/Maths/Maths in AI/Foundations|Foundations]] · [[notes/Maths/Maths in AI/Linear Algebra|Linear Algebra]] · [[notes/Maths/Maths in AI/Vectors|Vectors]] · [[notes/Maths/Linear Algebra in DS/Vectors|Vectors in NumPy]] · [[notes/Maths/Maths in AI/EigenValues|Eigenvalues]]
 - [[notes/Maths/Probability/Probability|Probability]]
 - [[notes/Statistics/Statistics|Statistics]]
 

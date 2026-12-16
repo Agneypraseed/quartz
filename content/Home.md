@@ -22,6 +22,7 @@ I'm a developer who loves building things and learning new technologies. This is
 
 ### Curriculum
 
+- **[[curriculum/Path by Astra|Path by Astra]]** — 12 weeks from PCA to a vision thesis pilot
 - [[curriculum/Curriculum|Curriculum]] — Maths and data structures
 - [[curriculum/Learning Theory|Learning Theory]] — Weekly study plan
 - **[[curriculum/Resources|Resources]]** — Structured learning roadmap
