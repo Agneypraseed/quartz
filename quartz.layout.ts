@@ -8,10 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      // TODO: Add your social links here!
-      GitHub: "https://github.com/your-username",
-      Twitter: "https://twitter.com/your-username",
-      // LinkedIn: "https://linkedin.com/in/your-username",
+      GitHub: "https://github.com/Agneypraseed",
     },
   }),
 }
